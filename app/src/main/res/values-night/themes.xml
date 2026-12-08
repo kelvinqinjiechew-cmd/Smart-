@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Same light theme in night mode. -->
+    <style name="Base.Theme.Map" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#008577</item>
+    </style>
+</resources>

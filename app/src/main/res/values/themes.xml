@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme (light only, so the white cards are always readable). -->
+    <style name="Base.Theme.Map" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#008577</item>
+    </style>
+
+    <style name="Theme.Map" parent="Base.Theme.Map" />
+</resources>

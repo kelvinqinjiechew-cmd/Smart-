@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F6FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:background="#008577"/>
+
+        <!-- App Banner -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="#008577"
+            android:paddingTop="20dp"
+            android:paddingBottom="22dp"
+            android:paddingLeft="24dp"
+            android:paddingRight="24dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="UTAR Smart Parking"
+                android:textSize="26sp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kampar Campus  •  SDG 11 Sustainable Mobility"
+                android:textSize="13sp"
+                android:textColor="#D9F2EC"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <!-- Form Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginBottom="18dp"
+            android:background="@drawable/input_background">
+
+            <!-- Log In / Sign Up Segmented Tabs -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:id="@+id/tabLogin"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="Log In"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:background="@drawable/find_button_background"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:layout_marginRight="8dp"/>
+
+                <TextView
+                    android:id="@+id/tabSignUp"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="Sign Up"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:textColor="#008577"
+                    android:background="@drawable/button_background"
+                    android:gravity="center"
+                    android:padding="10dp"/>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvFormSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sign in to access campus parking and permits"
+                android:textSize="14sp"
+                android:textColor="#6B7A76"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- User Role Selector (Sign Up Only) -->
+            <LinearLayout
+                android:id="@+id/layoutRole"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="8dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Account type"
+                    android:textSize="14sp"
+                    android:textColor="#6B7A76"/>
+
+                <RadioGroup
+                    android:id="@+id/rgRole"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:checkedButton="@+id/rbStudent">
+
+                    <RadioButton
+                        android:id="@+id/rbStudent"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="Student"
+                        android:textSize="16sp"
+                        android:textColor="#22302D"/>
+
+                    <RadioButton
+                        android:id="@+id/rbStaff"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="Staff"
+                        android:textSize="16sp"
+                        android:textColor="#22302D"/>
+
+                    <RadioButton
+                        android:id="@+id/rbVisitor"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="Visitor"
+                        android:textSize="16sp"
+                        android:textColor="#22302D"/>
+                </RadioGroup>
+            </LinearLayout>
+
+            <!-- Full Name (Sign Up Only) -->
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Full name"
+                android:inputType="textPersonName|textCapWords"
+                android:imeOptions="actionNext"
+                android:textSize="18sp"
+                android:textColor="#22302D"
+                android:textColorHint="#6B7A76"
+                android:layout_marginTop="4dp"
+                android:visibility="gone"/>
+
+            <!-- Student / Staff / Visitor ID -->
+            <EditText
+                android:id="@+id/etStudentId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Student / Staff / Visitor ID"
+                android:inputType="textCapCharacters|textNoSuggestions"
+                android:imeOptions="actionNext"
+                android:textSize="18sp"
+                android:textColor="#22302D"
+                android:textColorHint="#6B7A76"
+                android:layout_marginTop="6dp"
+                android:maxLength="20"/>
+
+            <!-- Password Row with Show/Hide Toggle -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="6dp">
+
+                <EditText
+                    android:id="@+id/etPassword"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:hint="Password"
+                    android:inputType="textPassword"
+                    android:imeOptions="actionDone"
+                    android:textSize="18sp"
+                    android:textColor="#22302D"
+                    android:textColorHint="#6B7A76"/>
+
+                <TextView
+                    android:id="@+id/tvTogglePassword"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Show"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#008577"
+                    android:paddingLeft="10dp"
+                    android:paddingRight="6dp"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"/>
+            </LinearLayout>
+
+            <!-- Confirm Password (Sign Up Only) -->
+            <EditText
+                android:id="@+id/etConfirmPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Confirm password"
+                android:inputType="textPassword"
+                android:imeOptions="actionDone"
+                android:textSize="18sp"
+                android:textColor="#22302D"
+                android:textColorHint="#6B7A76"
+                android:layout_marginTop="6dp"
+                android:visibility="gone"/>
+        </LinearLayout>
+
+        <!-- Primary Submit Button -->
+        <TextView
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Log In"
+            android:textSize="22sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:background="@drawable/find_button_background"
+            android:gravity="center"
+            android:padding="10dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Guest Access Button -->
+        <TextView
+            android:id="@+id/btnGuest"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Continue as Visitor (Guest)"
+            android:textSize="18sp"
+            android:textColor="#008577"
+            android:textStyle="bold"
+            android:background="@drawable/button_background"
+            android:gravity="center"
+            android:padding="10dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Mode Switch Prompt -->
+        <TextView
+            android:id="@+id/tvSwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No account yet? Sign up"
+            android:textSize="16sp"
+            android:textColor="#008577"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="10dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginBottom="30dp"/>
+    </LinearLayout>
+</ScrollView>

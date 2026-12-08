@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F6FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:background="#008577"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="#008577"
+            android:paddingTop="25dp"
+            android:paddingBottom="15dp"
+            android:paddingLeft="25dp"
+            android:paddingRight="25dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                    android:id="@+id/tvBack"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="&lt;"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:paddingRight="20dp"/>
+            <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Parking Permit"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvPermitStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="16sp"
+            android:textColor="#008577"
+            android:textStyle="bold"
+            android:background="@drawable/fee_box_background"
+            android:padding="14dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginBottom="20dp"
+            android:visibility="gone"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/input_background">
+            <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Permit period"
+                        android:textSize="14sp"
+                        android:textColor="#6B7A76"
+                        android:layout_marginLeft="0dp"
+                        android:layout_marginRight="0dp"/>
+            <TextView
+                        android:id="@+id/tvSemester"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="One semester (Oct 2026)"
+                        android:textSize="20sp"
+                        android:textColor="#22302D"
+                        android:textStyle="bold"
+                        android:layout_marginLeft="0dp"
+                        android:layout_marginRight="0dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/input_background">
+            <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Vehicle type"
+                        android:textSize="14sp"
+                        android:textColor="#6B7A76"
+                        android:layout_marginLeft="0dp"
+                        android:layout_marginRight="0dp"/>
+            <RadioGroup
+                        android:id="@+id/rgVehicle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:checkedButton="@+id/rbCar">
+                        <RadioButton
+                                        android:id="@+id/rbCar"
+                                        android:layout_height="wrap_content"
+                                        android:text="Car"
+                                        android:textSize="18sp"
+                                        android:textColor="#22302D"
+                                        android:layout_width="0dp"
+                                        android:layout_weight="1"/>
+                        <RadioButton
+                                        android:id="@+id/rbMotorcycle"
+                                        android:layout_height="wrap_content"
+                                        android:text="Motorcycle"
+                                        android:textSize="18sp"
+                                        android:textColor="#22302D"
+                                        android:layout_width="0dp"
+                                        android:layout_weight="1"/>
+                    </RadioGroup>
+            <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Plate number"
+                        android:textSize="14sp"
+                        android:textColor="#6B7A76"
+                        android:layout_marginLeft="0dp"
+                        android:layout_marginRight="0dp"
+                        android:layout_marginTop="12dp"/>
+            <EditText
+                        android:id="@+id/etPlate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="e.g. ABC 1234"
+                        android:inputType="textCapCharacters"
+                        android:textSize="18sp"
+                        android:textColor="#22302D"
+                        android:textColorHint="#6B7A76"
+                        android:layout_marginTop="4dp"
+                        android:maxLength="12"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/input_background">
+            <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Payment method"
+                        android:textSize="14sp"
+                        android:textColor="#6B7A76"
+                        android:layout_marginLeft="0dp"
+                        android:layout_marginRight="0dp"/>
+            <RadioGroup
+                        android:id="@+id/rgPayment"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:checkedButton="@+id/rbEwallet">
+                        <RadioButton
+                                        android:id="@+id/rbEwallet"
+                                        android:layout_height="wrap_content"
+                                        android:text="E-wallet"
+                                        android:textSize="18sp"
+                                        android:textColor="#22302D"
+                                        android:layout_width="match_parent"/>
+                        <RadioButton
+                                        android:id="@+id/rbBanking"
+                                        android:layout_height="wrap_content"
+                                        android:text="Online banking"
+                                        android:textSize="18sp"
+                                        android:textColor="#22302D"
+                                        android:layout_width="match_parent"/>
+                        <RadioButton
+                                        android:id="@+id/rbCard"
+                                        android:layout_height="wrap_content"
+                                        android:text="Credit / debit card"
+                                        android:textSize="18sp"
+                                        android:textColor="#22302D"
+                                        android:layout_width="match_parent"/>
+                    </RadioGroup>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutFee"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="16dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/fee_box_background">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Permit fee"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#008577"/>
+
+            <TextView
+                android:id="@+id/tvFee"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RM 50.00"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="#008577"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/btnBuy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Buy Permit"
+            android:textSize="22sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:background="@drawable/find_button_background"
+            android:gravity="center"
+            android:padding="10dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginBottom="30dp"/>
+    </LinearLayout>
+</ScrollView>
